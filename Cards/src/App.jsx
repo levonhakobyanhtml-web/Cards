@@ -19,14 +19,14 @@ function App() {
       description: "Ցամաքային ամենամեծ կաթնասունը՝ հզոր կնճիթով։",
       image: "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=500"
     },
-// {
-//       id: 3,
-//       name: "Գայլ",
-//       type: "Գիշատիչ",
-//       habitat: "Անտառներ և տափաստաններ",
-//       description: "Խելացի և ոհմակով ապրող, դիմացկուն գիշատիչ կենդանի։",
-//       image: "https://images.unsplash.com/photo-1588167056547-c183313da47c?w=500"
-//     },
+    {
+      id: 3,
+      name: "Գայլ",
+      type: "Գիշատիչ",
+      habitat: "Անտառներ և տափաստաններ",
+      description: "Խելացի և ոհմակով ապրող, դիմացկուն գիշատիչ կենդանի։",
+      image: "https://images.unsplash.com/photo-1588167056547-c183313da47c?w=500"
+    }
 //     {
 //       id: 4,
 //       name: "Վագր",
