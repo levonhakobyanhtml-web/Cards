@@ -51,14 +51,14 @@ function App() {
       description: "Ճարպիկ, խորամանկ և սուր լսողությամբ փոքր գիշատիչ։",
       image: "https://images.unsplash.com/photo-1516934024742-b461fba47600?w=500"
     },
-//     {
-//       id: 9,
-//       name: "Զեբր",
-//       type: "Խոտակեր",
-//       habitat: "Աֆրիկա",
-//       description: "Հայտնի է իր սև-սպիտակ գծերով, որոնք յուրահատուկ են ամեն առանձնյակի համար։",
-//       image: "https://images.unsplash.com/photo-1501706362039-c06b2d715385?w=500"
-//     },
+    {
+      id: 9,
+      name: "Զեբր",
+      type: "Խոտակեր",
+      habitat: "Աֆրիկա",
+      description: "Հայտնի է իր սև-սպիտակ գծերով, որոնք յուրահատուկ են ամեն առանձնյակի համար։",
+      image: "https://images.unsplash.com/photo-1501706362039-c06b2d715385?w=500"
+    },
 //     {
 //       id: 10,
 //       name: "Արծիվ",
