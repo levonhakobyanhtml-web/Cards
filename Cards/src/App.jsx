@@ -59,14 +59,14 @@ function App() {
       description: "Հայտնի է իր սև-սպիտակ գծերով, որոնք յուրահատուկ են ամեն առանձնյակի համար։",
       image: "https://images.unsplash.com/photo-1501706362039-c06b2d715385?w=500"
     },
-//     {
-//       id: 10,
-//       name: "Արծիվ",
-//       type: "Գիշատիչ",
-//       habitat: "Լեռներ և ժայռեր",
-//       description: "Հզոր թևերով և սուր տեսողությամբ երկնքի տիրակալը։",
-//       image: "https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=500"
-//     }
+    {
+      id: 10,
+      name: "Արծիվ",
+      type: "Գիշատիչ",
+      habitat: "Լեռներ և ժայռեր",
+      description: "Հզոր թևերով և սուր տեսողությամբ երկնքի տիրակալը։",
+      image: "https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=500"
+    }
   ];
 
   return (
