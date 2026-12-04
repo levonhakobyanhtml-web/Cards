@@ -34,39 +34,23 @@ function App() {
       habitat: "Ասիայի ջունգլիներ",
       description: "Կատվազգիների ամենամեծ ներկայացուցիչը՝ եզակի գծերով։",
       image: "https://images.unsplash.com/photo-1508817628294-5a453fa0b8fb?w=500"
-    }
-//     {
-//       id: 5,
-//       name: "Ընձուղտ",
-//       type: "Խոտակեր",
-//       habitat: "Աֆրիկայի սավաննաներ",
-//       description: "Աշխարհի ամենաբարձրահասակ ցամաքային կենդանին։",
-//       image: "https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=500"
-//     },
-//     {
-//       id: 6,
-//       name: "Արջ",
-//       type: "Ամենակեր",
-//       habitat: "Հյուսիսային անտառներ",
-//       description: "Խոշոր և ուժեղ կենդանի, որը ձմռանը քուն է մտնում։",
-//       image: "https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=500"
-//     },
-//     {
-//       id: 7,
-//       name: "Պանդա",
-//       type: "Խոտակեր",
-//       habitat: "Չինաստանի լեռներ",
-//       description: "Հազվագյուտ արջատեսակ, որը սնվում է հիմնականում բամբուկով։",
-//       image: "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=500"
-//     },
-//     {
-//       id: 8,
-//       name: "Աղվես",
-//       type: "Ամենակեր",
-//       habitat: "Անտառներ և դաշտեր",
-//       description: "Ճարպիկ, խորամանկ և սուր լսողությամբ փոքր գիշատիչ։",
-//       image: "https://images.unsplash.com/photo-1516934024742-b461fba47600?w=500"
-//     },
+    },
+    {
+      id: 7,
+      name: "Պանդա",
+      type: "Խոտակեր",
+      habitat: "Չինաստանի լեռներ",
+      description: "Հազվագյուտ արջատեսակ, որը սնվում է հիմնականում բամբուկով։",
+      image: "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=500"
+    },
+    {
+      id: 8,
+      name: "Աղվես",
+      type: "Ամենակեր",
+      habitat: "Անտառներ և դաշտեր",
+      description: "Ճարպիկ, խորամանկ և սուր լսողությամբ փոքր գիշատիչ։",
+      image: "https://images.unsplash.com/photo-1516934024742-b461fba47600?w=500"
+    },
 //     {
 //       id: 9,
 //       name: "Զեբր",
