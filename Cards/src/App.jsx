@@ -10,15 +10,15 @@ function App() {
       habitat: "Սավաննա",
       description: "Կենդանիների արքան, ապրում է խմբերով՝ փրայդներով։",
       image: "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500"
-    }
-//     {
-//       id: 2,
-//       name: "Փիղ",
-//       type: "Խոտակեր",
-//       habitat: "Աֆրիկա և Ասիա",
-//       description: "Ցամաքային ամենամեծ կաթնասունը՝ հզոր կնճիթով։",
-//       image: "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=500"
-//     },
+    },
+    {
+      id: 2,
+      name: "Փիղ",
+      type: "Խոտակեր",
+      habitat: "Աֆրիկա և Ասիա",
+      description: "Ցամաքային ամենամեծ կաթնասունը՝ հզոր կնճիթով։",
+      image: "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=500"
+    },
 // {
 //       id: 3,
 //       name: "Գայլ",
