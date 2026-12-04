@@ -26,15 +26,15 @@ function App() {
       habitat: "Անտառներ և տափաստաններ",
       description: "Խելացի և ոհմակով ապրող, դիմացկուն գիշատիչ կենդանի։",
       image: "https://images.unsplash.com/photo-1588167056547-c183313da47c?w=500"
+    },
+    {
+      id: 4,
+      name: "Վագր",
+      type: "Գիշատիչ",
+      habitat: "Ասիայի ջունգլիներ",
+      description: "Կատվազգիների ամենամեծ ներկայացուցիչը՝ եզակի գծերով։",
+      image: "https://images.unsplash.com/photo-1508817628294-5a453fa0b8fb?w=500"
     }
-//     {
-//       id: 4,
-//       name: "Վագր",
-//       type: "Գիշատիչ",
-//       habitat: "Ասիայի ջունգլիներ",
-//       description: "Կատվազգիների ամենամեծ ներկայացուցիչը՝ եզակի գծերով։",
-//       image: "https://images.unsplash.com/photo-1508817628294-5a453fa0b8fb?w=500"
-//     },
 //     {
 //       id: 5,
 //       name: "Ընձուղտ",
