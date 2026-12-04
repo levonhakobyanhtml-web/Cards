@@ -1,122 +1,107 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
-import './App.css'
+import AnimalCard from "./components/AnimalCard";
+import "./App.css";
 
 function App() {
-  const [count, setCount] = useState(0)
+  const animals = [
+    {
+      id: 1,
+      name: "Առյուծ",
+      type: "Գիշատիչ",
+      habitat: "Սավաննա",
+      description: "Կենդանիների արքան, ապրում է խմբերով՝ փրայդներով։",
+      image: "https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=500"
+    }
+//     {
+//       id: 2,
+//       name: "Փիղ",
+//       type: "Խոտակեր",
+//       habitat: "Աֆրիկա և Ասիա",
+//       description: "Ցամաքային ամենամեծ կաթնասունը՝ հզոր կնճիթով։",
+//       image: "https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=500"
+//     },
+// {
+//       id: 3,
+//       name: "Գայլ",
+//       type: "Գիշատիչ",
+//       habitat: "Անտառներ և տափաստաններ",
+//       description: "Խելացի և ոհմակով ապրող, դիմացկուն գիշատիչ կենդանի։",
+//       image: "https://images.unsplash.com/photo-1588167056547-c183313da47c?w=500"
+//     },
+//     {
+//       id: 4,
+//       name: "Վագր",
+//       type: "Գիշատիչ",
+//       habitat: "Ասիայի ջունգլիներ",
+//       description: "Կատվազգիների ամենամեծ ներկայացուցիչը՝ եզակի գծերով։",
+//       image: "https://images.unsplash.com/photo-1508817628294-5a453fa0b8fb?w=500"
+//     },
+//     {
+//       id: 5,
+//       name: "Ընձուղտ",
+//       type: "Խոտակեր",
+//       habitat: "Աֆրիկայի սավաննաներ",
+//       description: "Աշխարհի ամենաբարձրահասակ ցամաքային կենդանին։",
+//       image: "https://images.unsplash.com/photo-1547721064-da6cfb341d50?w=500"
+//     },
+//     {
+//       id: 6,
+//       name: "Արջ",
+//       type: "Ամենակեր",
+//       habitat: "Հյուսիսային անտառներ",
+//       description: "Խոշոր և ուժեղ կենդանի, որը ձմռանը քուն է մտնում։",
+//       image: "https://images.unsplash.com/photo-1530595467537-0b5996c41f2d?w=500"
+//     },
+//     {
+//       id: 7,
+//       name: "Պանդա",
+//       type: "Խոտակեր",
+//       habitat: "Չինաստանի լեռներ",
+//       description: "Հազվագյուտ արջատեսակ, որը սնվում է հիմնականում բամբուկով։",
+//       image: "https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?w=500"
+//     },
+//     {
+//       id: 8,
+//       name: "Աղվես",
+//       type: "Ամենակեր",
+//       habitat: "Անտառներ և դաշտեր",
+//       description: "Ճարպիկ, խորամանկ և սուր լսողությամբ փոքր գիշատիչ։",
+//       image: "https://images.unsplash.com/photo-1516934024742-b461fba47600?w=500"
+//     },
+//     {
+//       id: 9,
+//       name: "Զեբր",
+//       type: "Խոտակեր",
+//       habitat: "Աֆրիկա",
+//       description: "Հայտնի է իր սև-սպիտակ գծերով, որոնք յուրահատուկ են ամեն առանձնյակի համար։",
+//       image: "https://images.unsplash.com/photo-1501706362039-c06b2d715385?w=500"
+//     },
+//     {
+//       id: 10,
+//       name: "Արծիվ",
+//       type: "Գիշատիչ",
+//       habitat: "Լեռներ և ժայռեր",
+//       description: "Հզոր թևերով և սուր տեսողությամբ երկնքի տիրակալը։",
+//       image: "https://images.unsplash.com/photo-1611689342806-0863700ce1e4?w=500"
+//     }
+  ];
 
   return (
-    <>
-      <section id="center">
-        <div className="hero">
-          <img src={heroImg} className="base" width="170" height="179" alt="" />
-          <img src={reactLogo} className="framework" alt="React logo" />
-          <img src={viteLogo} className="vite" alt="Vite logo" />
-        </div>
-        <div>
-          <h1>Get started</h1>
-          <p>
-            Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
-          </p>
-        </div>
-        <button
-          type="button"
-          className="counter"
-          onClick={() => setCount((count) => count + 1)}
-        >
-          Count is {count}
-        </button>
-      </section>
+    <div className="app-container">
 
-      <div className="ticks"></div>
-
-      <section id="next-steps">
-        <div id="docs">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#documentation-icon"></use>
-          </svg>
-          <h2>Documentation</h2>
-          <p>Your questions, answered</p>
-          <ul>
-            <li>
-              <a href="https://vite.dev/" target="_blank">
-                <img className="logo" src={viteLogo} alt="" />
-                Explore Vite
-              </a>
-            </li>
-            <li>
-              <a href="https://react.dev/" target="_blank">
-                <img className="button-icon" src={reactLogo} alt="" />
-                Learn more
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="social">
-          <svg className="icon" role="presentation" aria-hidden="true">
-            <use href="/icons.svg#social-icon"></use>
-          </svg>
-          <h2>Connect with us</h2>
-          <p>Join the Vite community</p>
-          <ul>
-            <li>
-              <a href="https://github.com/vitejs/vite" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#github-icon"></use>
-                </svg>
-                GitHub
-              </a>
-            </li>
-            <li>
-              <a href="https://chat.vite.dev/" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#discord-icon"></use>
-                </svg>
-                Discord
-              </a>
-            </li>
-            <li>
-              <a href="https://x.com/vite_js" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#x-icon"></use>
-                </svg>
-                X.com
-              </a>
-            </li>
-            <li>
-              <a href="https://bsky.app/profile/vite.dev" target="_blank">
-                <svg
-                  className="button-icon"
-                  role="presentation"
-                  aria-hidden="true"
-                >
-                  <use href="/icons.svg#bluesky-icon"></use>
-                </svg>
-                Bluesky
-              </a>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <div className="ticks"></div>
-      <section id="spacer"></section>
-    </>
-  )
+      <div className="cards-grid">
+        {animals.map((animal) => (
+          <AnimalCard
+            key={animal.id}
+            name={animal.name}
+            type={animal.type}
+            habitat={animal.habitat}
+            description={animal.description}
+            image={animal.image}
+          />
+        ))}
+      </div>
+    </div>
+  );
 }
 
-export default App
+export default App;
